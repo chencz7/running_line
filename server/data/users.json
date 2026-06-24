@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": "2d6ef831-3e93-499a-9e94-af7b077dd61a",
+      "username": "testuser",
+      "passwordHash": "$2b$10$xwtrFzG6M5tINU2cLrBXK.BOjOxY0MZigbOHpVnDVlhqsi954DAxW",
+      "mustChangePassword": false,
+      "createdAt": "2026-06-03T08:16:11.228Z"
+    },
+    {
+      "id": "d979fda0-4e78-4c63-8559-5eb3e0a9b02f",
+      "username": "chencaizhong",
+      "passwordHash": "$2b$10$yOg9r3Qu/M0oclZHfQPtZOBLnWU4h9PpqtdG3qLf2SsQaVXOVV4K2",
+      "mustChangePassword": false,
+      "createdAt": "2026-06-03T08:17:38.060Z"
+    },
+    {
+      "id": "c254d830-8e61-44e2-868e-f2a12f0f7ac9",
+      "username": "test",
+      "passwordHash": "$2b$10$j/sn35uVewZhOObEB9Qg4OO2RP9FURyoCnYxNlbKJ8xegtn5n4FD2",
+      "mustChangePassword": false,
+      "createdAt": "2026-06-03T08:56:23.817Z"
+    }
+  ]
+}
